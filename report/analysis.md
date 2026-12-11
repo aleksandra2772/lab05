@@ -15,7 +15,7 @@
 
 | Продукт | Класс | Адрес | Основные источники |
 |---|---|---|---|
-| Сайт частного фотографа | Сайт-визитка (онлайн-портфолио) | платформа [wfolio.ru](https://wfolio.ru); | демо-шаблон на главной странице wfolio; [описание wfolio на Startpack](https://startpack.ru/application/wfolio) |
+| Сайт частного фотографа | Сайт-визитка (онлайн-портфолио) | платформа [wfolio.ru](https://wfolio.ru) | демо-шаблон на главной странице wfolio; [описание wfolio на Startpack](https://startpack.ru/application/wfolio) |
 | Wildberries | Маркетплейс (многосторонняя платформа) | [wildberries.ru](https://www.wildberries.ru) | [документация WB API](https://dev.wildberries.ru/openapi/api-information); [портал продавцов](https://seller.wildberries.ru) |
 | ОРИОКС МИЭТ | Корпоративный (образовательный) портал организации | [orioks.miet.ru](https://orioks.miet.ru) | личный кабинет студента (наблюдаемые функции); [описание образовательной программы МИЭТ с упоминанием ОРИОКС](https://old.miet.ru/sveden/files/aio/Opisanie_OP_09.04.01_IUiVS_2025.pdf) |
 
